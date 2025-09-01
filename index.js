@@ -62,4 +62,6 @@ const outputFile = argv.output;
 if (outputFile) {
     fs.writeFileSync(outputFile, resultArray.join('\n'), 'utf-8');
     console.log(`Saved output to ${outputFile}`);
+} else {
+	console.log(resultArray);
 }
